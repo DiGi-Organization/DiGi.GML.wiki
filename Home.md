@@ -1,5 +1,3 @@
-# DiGi.GML Wiki
-
 Geography Markup Language (GML) reader, writer, and validation schema engine for urban-scale models.
 
 * **Target Frameworks:** `net8.0-windows`, `netstandard2.0`
